@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --underweight: orange;
+  --normal: green;
+  --overweight: lightcoral;
+  --obese: crimson;
+}
+
+body {
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  background: url(bg.png) center/cover no-repeat fixed;
+  padding: 2rem 0; /* so content gets breathing space */
+}
+
+h1 {
+  text-align: center;
+  margin: 2rem;
+}
+
+.container {
+  width: 90%;
+  max-width: 420px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.25);
+  gap: 1rem;
+}
+
+.calculator {
+  display: grid;
+  gap: 1rem;
+}
+
+.calculator div {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.15rem 1.25rem;
+}
+
+.calculator label {
+  flex: 0 1 120px;
+  font-weight: 600;
+}
+
+.calculator input {
+  flex: 1;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 10px;
+  outline-color: #555;
+  font-size: 1.25rem;
+  text-align: center;
+}
+
+.calculator button {
+  width: 50%;
+  margin: 1.25rem 0.75rem;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  background-color: #00a1a3;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-radius: 5px;
+  transition: all 0.3s ease-in-out;
+}
+
+.calculator button[type="reset"] {
+  background: #444;
+}
+
+.calculator button:hover {
+  filter: brightness(120%);
+}
+
+.output {
+  padding: 2rem;
+  text-align: center;
+}
+
+#bmi {
+  font-size: 4rem;
+}
+
+#desc strong {
+  text-transform: uppercase;
+}
+.bmi-scale {
+  padding: 0.5rem 0.75rem;
+  display: flex;
+}
+
+.bmi-scale div {
+  flex: 1;
+  text-transform: uppercase;
+  text-align: center;
+  border-top: 5px solid var(--clr);
+  /* font-size: small; */
+  padding: 10px;
+}
+
+.bmi-scale h4 {
+  font-size: 0.75rem;
+  color: slategray;
+}
+
+.Undereweight {
+  color: var(--underweight);
+}
+
+.Normal {
+  color: var(--normal);
+}
+.Overweight {
+  color: var(--overweight);
+}
+
+.Obese {
+  color: var(--obese);
+}
+
+.right-section {
+  background-color: #fff;
+  width: 90%;
+  max-width: 420px;
+  margin-top: 1.25rem;
+  border-radius: 10px;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.25);
+  gap: 1rem;
+  padding: 3rem;
+}
+
+
+@media (min-width: 768px) {
+  body {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    align-items: flex-start;
+    padding-top: 3rem;
+  }
+
+  .container,
+  .right-section {
+    max-width: 420px;
+    width: 100%;
+  }
+
+  .right-section {
+    margin-top: 0; /* remove top margin so they align */
+  }
+}

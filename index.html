@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>BMI Calculator</h1>
+
+      <form class="calculator">
+        <div>
+          <label for="weight">Weight (Kg)</label>
+          <input type="number" id="weight" step="0.01" value="0" min="0" />
+        </div>
+
+        <div>
+          <label for="height">Height (Cm)</label>
+          <input type="number" id="height" step="0.01" value="0" min="0" />
+        </div>
+        <div>
+          <label for="age">Age</label>
+          <input type="number" id="age" step="0.01" value="0" min="0" />
+        </div>
+        <div>
+          <button type="submit">Caclulate</button>
+          <button type="reset">Reset</button>
+        </div>
+      </form>
+
+      <section class="output">
+        <h3>Your BMI is:</h3>
+        <p id="bmi">0</p>
+        <p id="desc">N/A</p>
+      </section>
+
+      <section class="bmi-scale">
+        <div style="--clr: var(--underweight)">
+          <h4>Underweight</h4>
+          <p>&lt; 18.5</p>
+        </div>
+        <div style="--clr: var(--normal)">
+          <h4>Normal</h4>
+          <p>18.5 - 25</p>
+        </div>
+        <div style="--clr: var(--overweight)">
+          <h4>Overerweight</h4>
+          <p>25 - 30</p>
+        </div>
+        <div style="--clr: var(--obese)">
+          <h4>Obese</h4>
+          <p>30+</p>
+        </div>
+      </section>
+    </div>
+
+    <div class="right-section">
+      <h2>An AI overview report</h2>
+      <p id="loading" style="font-weight:bold; color:#555;">Enter Height & Weight toi get report</p>
+
+      
+      <ul id="risks"></ul>
+      <ul id="diet"></ul>
+      <ul id="exercise"></ul>
+      <ul id="advice"></ul>
+      <p id="summary"></p>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
+
+<!-- 
+.container {
+  width: 90%;
+  max-width: 420px;
+  background: rgba(255, 255, 255, 0.15); /* transparent glass */
+  backdrop-filter: blur(15px);           /* frosted blur */
+  -webkit-backdrop-filter: blur(15px);   /* Safari support */
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.3); /* subtle glass border */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  padding: 1rem;
+  gap: 1rem;
+} -->
